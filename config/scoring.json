@@ -1,0 +1,90 @@
+{
+  "criteria": [
+    {
+      "key": "margin",
+      "label": "Arres potencial",
+      "weight": 25,
+      "icon": "💰",
+      "description": "Eladasi ar es beszerzesi ar kozotti kulonbseg. Cel: min. 60% arres.",
+      "isInverse": false,
+      "sortOrder": 1
+    },
+    {
+      "key": "huGap",
+      "label": "Magyar piaci HIANY",
+      "weight": 20,
+      "icon": "🇭🇺",
+      "description": "100 = sehol nem kaphato HU-ban, 0 = mindenhol elerheto.",
+      "isInverse": false,
+      "sortOrder": 2
+    },
+    {
+      "key": "trendGlobal",
+      "label": "Trend-erosseg (globalis)",
+      "weight": 15,
+      "icon": "📈",
+      "description": "Google Trends, Amazon ranking, social media engagement alapjan.",
+      "isInverse": false,
+      "sortOrder": 3
+    },
+    {
+      "key": "huSocialSaturation",
+      "label": "Social media telitettseg HU",
+      "weight": 10,
+      "icon": "📱",
+      "description": "100 = senki nem hirdeti magyarul, 0 = rengeteg magyar hirdetes. INVERZ!",
+      "isInverse": true,
+      "sortOrder": 4
+    },
+    {
+      "key": "temuAvailability",
+      "label": "Temu/direkt rendelhetoseg",
+      "weight": 10,
+      "icon": "🚫",
+      "description": "100 = nem rendelheto Temu-rol kozvetlenul, 0 = egyszeru. INVERZ!",
+      "isInverse": true,
+      "sortOrder": 5
+    },
+    {
+      "key": "viralPotential",
+      "label": "Viralis potencial",
+      "weight": 10,
+      "icon": "🔥",
+      "description": "Mennyire mutatos, video-barat, WOW-faktoru a termek.",
+      "isInverse": false,
+      "sortOrder": 6
+    },
+    {
+      "key": "sourcing",
+      "label": "Beszerzesi egyszeruseg",
+      "weight": 5,
+      "icon": "📦",
+      "description": "Alibaba/nagyker elerhetoseg, alacsony MOQ, EU raktar.",
+      "isInverse": false,
+      "sortOrder": 7
+    },
+    {
+      "key": "returnRisk",
+      "label": "Visszakuldesi kockazat",
+      "weight": 3,
+      "icon": "↩️",
+      "description": "100 = minimalis visszakuldes, 0 = magas kockazat.",
+      "isInverse": false,
+      "sortOrder": 8
+    },
+    {
+      "key": "legal",
+      "label": "Jogi korlatok",
+      "weight": 2,
+      "icon": "⚖️",
+      "description": "100 = semmilyen specialis engedely nem kell, 0 = CE, orvostechnikai stb.",
+      "isInverse": false,
+      "sortOrder": 9
+    }
+  ],
+  "thresholds": {
+    "GO": 80,
+    "MAYBE": 60,
+    "SKIP": 0
+  }
+}

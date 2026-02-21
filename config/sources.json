@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "tier1": {
+      "label": "Kozvetlen forrasok (megbizhato)",
+      "sources": []
+    },
+    "tier2": {
+      "label": "Kozvetett forrasok (trend cikkek)",
+      "sources": []
+    },
+    "tier3": {
+      "label": "Korlatozott forrasok",
+      "sources": []
+    }
+  },
+  "_comment": "v2-ben toltjuk fel a konkret forrasokkal"
+}

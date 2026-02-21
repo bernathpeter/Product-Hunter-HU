@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Generated files
+output/dashboard.html
+data/product-hunter.db
+data/product-hunter.db-wal
+data/product-hunter.db-shm
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Claude Code local
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store

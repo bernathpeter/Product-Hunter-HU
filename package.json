@@ -1,0 +1,23 @@
+{
+  "name": "product_hunter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "init-db": "node data/init-db.js",
+    "seed": "node data/demo/seed-demo.js",
+    "dashboard": "node src/dashboard/generate-dashboard.js",
+    "build": "node data/init-db.js && node data/demo/seed-demo.js && node src/dashboard/generate-dashboard.js",
+    "open": "start output/dashboard.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2"
+  }
+}

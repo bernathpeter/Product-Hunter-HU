@@ -1,0 +1,16 @@
+{
+  "topN": 5,
+  "currency": "HUF",
+  "usdToHuf": 390,
+  "runFrequency": "weekly",
+  "dashboard": {
+    "theme": "dark",
+    "language": "hu",
+    "showSkipProducts": true,
+    "skipOpacity": 0.5
+  },
+  "scoring": {
+    "goThreshold": 80,
+    "maybeThreshold": 60
+  }
+}
