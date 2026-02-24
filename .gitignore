@@ -11,8 +11,9 @@ data/product-hunter.db-shm
 .vscode/
 *.code-workspace
 
-# Claude Code local
-.claude/
+# Claude Code local (rules és skills BENNE MARAD a gitben)
+.claude/settings.local.json
+.claude/worktrees/
 
 # OS files
 Thumbs.db

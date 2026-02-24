@@ -11,7 +11,9 @@
     "seed": "node data/demo/seed-demo.js",
     "dashboard": "node src/dashboard/generate-dashboard.js",
     "build": "node data/init-db.js && node data/demo/seed-demo.js && node src/dashboard/generate-dashboard.js",
-    "open": "start output/dashboard.html"
+    "open": "start output/dashboard.html",
+    "pipeline-import": "node src/pipeline/pipeline-import.js",
+    "pipeline": "node src/pipeline/pipeline-import.js && node src/dashboard/generate-dashboard.js"
   },
   "keywords": [],
   "author": "",

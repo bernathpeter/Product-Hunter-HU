@@ -6,13 +6,31 @@ Magyar piaci termékkeresési és értékelési rendszer. Trendi külföldi term
 
 ```
 Product_hunter/
+├── .claude/
+│   ├── rules/                 # Pipeline szabályok
+│   │   ├── 00-output-contract.md   # Bemenet/kimenet szerződés
+│   │   ├── 10-stoplist.md          # STOP kategóriák (automatikus kizárás)
+│   │   └── 20-source-policy.md     # Forrás és evidence politika
+│   └── skills/                # 7 pipeline fázis
+│       ├── ideas/SKILL.md         # /ideas – Ötletlista generálás
+│       ├── trends/SKILL.md        # /trends – Google Trends ellenőrzés
+│       ├── keywords/SKILL.md      # /keywords – Keyword volumen
+│       ├── market-scan/SKILL.md   # /market-scan – Magyar piaci scan
+│       ├── score/SKILL.md         # /score – Pontozás (bridge)
+│       ├── validate/SKILL.md      # /validate – Validációs csomag
+│       └── report/SKILL.md        # /report – Döntési memo
 ├── config/
 │   ├── scoring.json       # 9 pontozási kritérium (súlyok, leírások)
 │   ├── settings.json      # Általános beállítások (árfolyam, küszöbök, dashboard konfig)
-│   └── sources.json       # Adatforrások (v2-ben töltjük fel)
+│   └── sources.json       # Adatforrások
 ├── data/
 │   ├── init-db.js         # SQLite séma + scoring_criteria betöltés
 │   ├── product-hunter.db  # SQLite adatbázis (generált, NE commitold!)
+│   ├── candidates.jsonl   # Pipeline: termékjelöltek (generált)
+│   ├── trends.csv         # Pipeline: trend adatok (generált)
+│   ├── keywords.csv       # Pipeline: keyword volumen (generált)
+│   ├── market_scan.csv    # Pipeline: piaci scan (generált)
+│   ├── scorecard.csv      # Pipeline: összesített pontszámok (generált)
 │   └── demo/
 │       └── seed-demo.js   # 10 realisztikus demo termék betöltése
 ├── src/
@@ -20,14 +38,21 @@ Product_hunter/
 │   │   └── scorer.js      # ScoringEngine osztály – súlyozott pontszámítás + DB mentés
 │   ├── dashboard/
 │   │   └── generate-dashboard.js  # Statikus HTML dashboard generálás (React + Tailwind)
+│   ├── pipeline/
+│   │   └── pipeline-import.js     # Bridge script: pipeline fájlok → DB + scoring
 │   └── research/          # v2: élő keresés modulok (jelenleg üres vázak)
 │       ├── scraper.js
 │       ├── hu-market-check.js
 │       └── sources/       # amazon.js, aliexpress.js, google-trends.js, tiktok.js
+├── evidence/
+│   ├── trends_exports/    # Google Trends CSV exportok
+│   └── screenshots/       # Ár- és piaci bizonyítékok
+├── reports/               # Pipeline riportok (generált)
 ├── output/
 │   └── dashboard.html     # Generált dashboard (NE commitold!)
 ├── docs/
 │   ├── scoring-guide.md
+│   ├── deep-research-report.md
 │   └── changelog.md
 ├── prompts/
 │   ├── research-prompt.md
@@ -51,6 +76,42 @@ Product_hunter/
 | `npm run seed` | Csak demo adatok betöltése |
 | `npm run dashboard` | Csak dashboard HTML újragenerálás |
 | `npm run open` | Dashboard megnyitása böngészőben |
+| `npm run pipeline-import` | Pipeline adatok importálása DB-be |
+| `npm run pipeline` | Pipeline import + dashboard frissítés |
+
+## Pipeline (Skills)
+
+7 fázisos, skill-alapú termékkeresési pipeline:
+
+```
+/ideas → /trends → /keywords → /market-scan → /score → /validate → /report
+```
+
+| # | Skill | Leírás | Chrome? |
+|---|-------|--------|---------|
+| 1 | `/ideas` | 50-150 termékjelölt generálás | Nem |
+| 2 | `/trends` | Google Trends adatok | Igen |
+| 3 | `/keywords` | Keyword volumen | Igen |
+| 4 | `/market-scan` | Magyar piaci scan | Igen |
+| 5 | `/score` | Pontozás + DB import | Nem |
+| 6 | `/validate` | Top termékek validációs terv | Nem |
+| 7 | `/report` | Döntési memo | Nem |
+
+**Bridge script**: `src/pipeline/pipeline-import.js` – összefűzi a 4 adatfájlt, importálja DB-be, ScoringEngine-nel pontoz.
+
+### Pipeline adatfájlok
+
+- `data/candidates.jsonl` — JSONL, soronként 1 termékjelölt
+- `data/trends.csv` — Google Trends adatok
+- `data/keywords.csv` — Keyword volumen
+- `data/market_scan.csv` — Piaci scan (árak, gap assessment)
+- `data/scorecard.csv` — Összesített pontszámok (kimenet)
+
+### Pipeline szabályok (`.claude/rules/`)
+
+- `00-output-contract.md` — Melyik skill mit olvas és ír
+- `10-stoplist.md` — Automatikus kizárási kategóriák (jogi, logisztikai, compliance, piaci)
+- `20-source-policy.md` — Scraping tilalom, evidence követelmények, forrás megbízhatóság
 
 ## Adatbázis séma
 
@@ -102,4 +163,7 @@ npm run open
 
 # Csak dashboard újragenerálás (ha a kód változott, de az adatok nem)
 npm run dashboard
+
+# Pipeline futtatás (import + dashboard)
+npm run pipeline
 ```
