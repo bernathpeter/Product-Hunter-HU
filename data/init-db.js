@@ -66,6 +66,7 @@ db.exec(`
         rating TEXT CHECK(rating IN ('GO', 'MAYBE', 'SKIP')),
 
         tags TEXT,
+        discovery_method TEXT,
         source_refs TEXT,
         source_url TEXT,
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP,

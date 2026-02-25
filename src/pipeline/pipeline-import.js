@@ -163,7 +163,7 @@ const insertProduct = db.prepare(`
     recommended_price_huf, margin_percent,
     why_good, risks,
     competitors_hu_webshops, competitors_temu, competitors_hu_ads,
-    tags, source_refs, source_url
+    tags, discovery_method, source_refs, source_url
   ) VALUES (
     ?, ?, ?, ?, ?, ?,
     ?, ?, 'USD', ?,
@@ -171,7 +171,7 @@ const insertProduct = db.prepare(`
     ?, ?,
     ?, ?,
     ?, ?, ?,
-    ?, ?, ?
+    ?, ?, ?, ?
   )
 `);
 
@@ -227,6 +227,7 @@ const importAll = db.transaction(() => {
       competitorsTemu,
       competitorsHuAds,
       Array.isArray(c.tags) ? c.tags.join(',') : (c.tags || ''),
+      c.discoveryMethod || 'llm-ideas',
       c.sourcePlatform || null,
       c.sourceUrl || null
     );
@@ -251,10 +252,23 @@ const importAll = db.transaction(() => {
       marginPercent >= 40 ? 50 : 30;
 
     // 2. Magyar piaci HIÁNY (huGap)
-    const gapScore = gapAssessment === 'full_gap' ? 95 :
-      gapAssessment === 'partial_gap' ? 65 :
-      huWebshopCount <= 1 ? 80 :
-      huWebshopCount <= 3 ? 50 : 20;
+    // Tier 3 cap: LLM becslésű adatok alacsonyabb max pontot kapnak
+    const notes = m.notes || '';
+    const isLlmEstimated = notes.toLowerCase().includes('llm estimated');
+
+    let gapScore;
+    if (gapAssessment === 'full_gap') {
+      gapScore = isLlmEstimated ? 50 : 95;
+    } else if (gapAssessment === 'partial_gap') {
+      let baseScore = huWebshopCount <= 2 ? 65 :
+        huWebshopCount <= 5 ? 50 :
+        huWebshopCount <= 8 ? 35 : 20;
+      gapScore = isLlmEstimated ? Math.min(baseScore, 40) : baseScore;
+    } else {
+      // no_gap — nem változik (már alacsony)
+      gapScore = huWebshopCount <= 1 ? 80 :
+        huWebshopCount <= 3 ? 50 : 20;
+    }
 
     // 3. Trend erősség (trendGlobal)
     const trendBonus = trendDirection === 'rising' ? 15 : trendDirection === 'declining' ? -10 : 0;
@@ -288,7 +302,7 @@ const importAll = db.transaction(() => {
 
     const scores = {
       margin: { score: marginScore, reasoning: `Árrés: ~${marginPercent}%. Pipeline kalkuláció.` },
-      huGap: { score: gapScore, reasoning: `Gap: ${gapAssessment}. ${huWebshopCount} webshop, ${huAdCount} hirdetés.` },
+      huGap: { score: gapScore, reasoning: `Gap: ${gapAssessment}. ${huWebshopCount} webshop, ${huAdCount} hirdetés.${isLlmEstimated ? ' [Tier 3 cap aktív]' : ''}` },
       trendGlobal: { score: trendGlobalScore, reasoning: `Trend: ${trendScore}/100, irány: ${trendDirection}.` },
       huSocialSaturation: { score: saturationScore, reasoning: `${huAdCount} magyar hirdetés. ${saturationScore >= 70 ? 'Alacsony' : 'Közepes/magas'} telítettség.` },
       temuAvailability: { score: temuScore, reasoning: `Temu ár: ${temuPrice || 'n/a'} Ft. ${temuScore >= 70 ? 'Nehezen elérhető' : 'Elérhető'} Temu-n.` },

@@ -1,75 +1,75 @@
 candidate_id,product_db_id,name,total_score,rating,margin,huGap,trendGlobal,huSocialSaturation,temuAvailability,viralPotential,sourcing,returnRisk,legal
-c-001,115,"Napelemes kerti fáklya lámpa lobogó effekttel",64.7,MAYBE,90,65,45,75,15,55,85,70,80
-c-002,116,"Okos kerti öntöző WiFi időzítővel",58.7,SKIP,65,65,30,95,35,40,85,70,80
-c-003,117,"Kültéri LED szúnyogcsapda UV fénnyel",61,MAYBE,80,65,35,95,15,40,80,70,80
-c-005,118,"Napelemes szökőkút úszó kerti tóba",62.2,MAYBE,80,50,40,95,35,55,80,70,80
-c-006,119,"Okos növényszenzor talajnedvesség-mérő",63,MAYBE,80,65,35,95,35,40,80,70,80
-c-007,120,"3D Hold lámpa mágneses lebegő",60.7,MAYBE,80,65,18,95,35,40,85,70,80
-c-008,121,"Digitális homokóra LED keretben",58.2,SKIP,80,50,35,75,35,40,85,70,80
-c-009,122,"Fali mágneses növénytartó rendszer",61.7,MAYBE,80,65,25,95,35,40,85,70,80
-c-010,123,"Napelemes kristály fénycsapda ablakba",60.2,MAYBE,80,65,30,75,35,40,80,70,80
-c-011,124,"Retrofit okos függönymotor",61.7,MAYBE,80,65,25,95,35,40,85,70,80
-c-012,125,"LED neon felirat egyedi szöveggel",58.2,SKIP,80,50,35,75,35,40,85,70,80
-c-013,126,"Mini hordozható címkenyomtató Bluetooth",44.5,SKIP,80,20,15,50,15,40,80,70,80
-c-014,127,"Okos gyűrű egészségfigyelő",61.5,MAYBE,80,65,50,75,15,40,85,70,80
-c-015,128,"Nyakba akasztható légtisztító mini",58.7,SKIP,80,65,20,75,35,40,80,70,80
-c-016,129,"Bluetooth nyomkövető kártya pénztárcába",55,SKIP,80,20,45,75,35,55,80,70,80
-c-017,130,"Hordozható elektromos kézlegyező",60.7,MAYBE,90,65,30,75,15,40,80,70,80
-c-018,131,"UV-C sterilizáló doboz telefonhoz",59,SKIP,80,65,20,75,35,40,85,70,80
-c-019,132,"Okos digitalizáló toll jegyzeteléshez",62,MAYBE,80,65,40,75,35,40,85,70,80
-c-020,133,"Ultrahangos szemüvegtisztító mini",60.2,MAYBE,80,65,30,75,35,40,80,70,80
-c-021,134,"Mini GPS nyomkövető macskáknak",59,SKIP,80,20,70,75,35,55,85,70,80
-c-022,135,"Automata macskajáték lézerrel",55,SKIP,80,20,45,75,35,55,80,70,80
-c-023,136,"Szilikon kutyamancs-mosó pohár",52,SKIP,80,20,35,75,35,40,80,70,80
-c-024,137,"Interaktív kutya nyalószőnyeg",52.5,SKIP,90,20,35,75,15,40,80,70,80
-c-025,138,"Hordozható kutya vízipalack szűrővel",52,SKIP,80,20,35,75,35,40,80,70,80
-c-026,139,"Okos kisállat etető kamerával",58.2,SKIP,80,20,65,75,35,55,85,70,80
-c-027,140,"Macska ablakülés tapadókorongos",55,SKIP,80,20,45,75,35,55,80,70,80
-c-028,141,"Elektromos gravitációs fűszerőrlő szett",52.2,SKIP,80,20,35,75,35,40,85,70,80
-c-029,142,"Univerzális szilikon fedő készlet 6 db",51.5,SKIP,90,20,15,75,35,40,80,70,80
-c-030,143,"Mini gofri sütő figurás formákkal",57.5,SKIP,80,65,10,75,35,40,85,70,80
-c-031,144,"Hőmérséklet-kijelzős üveg vízforraló",50,SKIP,80,20,20,75,35,40,85,70,80
-c-032,145,"Hordozható USB-C turmix gép",52,SKIP,80,20,35,75,35,40,80,70,80
-c-033,146,"Mágneses fűszertartó szett falra",50,SKIP,80,20,20,75,35,40,85,70,80
-c-034,147,"Elektromos tejhabosító USB töltős",51.2,SKIP,80,20,30,75,35,40,80,70,80
-c-035,148,"Újrahasználható szilikon sütőlap szett",47.5,SKIP,80,20,5,75,35,40,80,70,80
-c-036,149,"Okos fogkefetartó UV sterilizálóval",63.2,MAYBE,80,65,35,95,35,40,85,70,80
-c-037,150,"Víznyomás-növelő zuhanyfej szűrővel",54.2,SKIP,80,20,40,75,35,55,80,70,80
-c-038,151,"Automata habszappan adagoló érintésmentes",60.7,MAYBE,80,65,20,95,35,40,80,70,80
-c-039,152,"LED nagyítós sminktükör tapadókoronggal",61,MAYBE,80,65,35,75,35,40,80,70,80
-c-040,153,"Termosztátos csaptelep adapter gyerekbiztos",61,MAYBE,80,65,20,95,35,40,85,70,80
-c-041,154,"Összecsukható szilikon lefolyószűrő",59.2,SKIP,80,65,10,95,35,40,80,70,80
-c-042,155,"Mini masszázspisztoly hordozható",47.7,SKIP,80,20,35,50,15,40,85,70,80
-c-043,156,"Okos ugráló kötél számlálóval",64.2,MAYBE,80,65,60,75,15,55,80,70,80
-c-044,157,"Hűtő-melegítő szemmasszírozó",64.5,MAYBE,80,65,60,75,15,55,85,70,80
-c-045,158,"EMS nyakmasszírozó intelligens",56.2,SKIP,80,20,65,75,15,55,85,70,80
-c-047,159,"Akupresszúrás lábmasszírozó szőnyeg",52,SKIP,80,20,55,50,15,55,80,70,80
-c-049,160,"Monitor fénysáv asztali lámpa",64,MAYBE,80,65,45,75,35,55,80,70,80
-c-050,161,"Ergonomikus vertikális egér vezeték nélküli",60.2,MAYBE,80,65,30,75,35,40,80,70,80
-c-051,162,"Szilikon kábeltartó asztali szervező",58.7,SKIP,80,65,20,75,35,40,80,70,80
-c-052,163,"Hordozható E-Ink jegyzetfüzet",59,SKIP,80,65,20,75,35,40,85,70,80
-c-053,164,"3-in-1 vezeték nélküli töltő állvány",52,SKIP,80,20,35,75,35,40,80,70,80
-c-054,165,"USB asztali mini klíma párologtatóval",60.2,MAYBE,80,65,30,75,35,40,80,70,80
-c-055,166,"Bluetooth hangszóró ébresztőóra LED-del",60.2,MAYBE,80,65,30,75,35,40,80,70,80
-c-057,167,"Mini autós kézi porszívó akkumulátoros",59.5,SKIP,80,65,25,75,35,40,80,70,80
-c-058,168,"Autós hátsó ülés rendszerező tablet tartóval",59.5,SKIP,80,65,25,75,35,40,80,70,80
-c-059,169,"LED autós belső ambient világítás RGB",58.2,SKIP,80,50,40,75,15,55,80,70,80
-c-060,170,"Napelemes gumiabroncs-nyomásmérő TPMS",60.5,MAYBE,80,65,30,75,35,40,85,70,80
-c-061,171,"Autós fejpárna memóriahabos nyaktámasz",58,SKIP,80,65,15,75,35,40,80,70,80
-c-062,172,"Lézeres szintező öntapadós falra",59.2,SKIP,65,65,35,95,35,40,80,70,80
-c-063,173,"Akkus mini ragasztópisztoly",54,SKIP,80,20,35,95,35,40,80,70,80
-c-064,174,"24-in-1 precíziós csavarhúzó szett",60.7,MAYBE,80,65,20,95,35,40,80,70,80
-c-065,175,"Elektromos akkus olló kartonhoz",62.2,MAYBE,80,65,30,95,35,40,80,70,80
-c-066,176,"Mini hőlégfúvó USB töltős",60.7,MAYBE,80,65,20,95,35,40,80,70,80
-c-067,177,"UV színváltós napszemüveg",59.7,SKIP,90,20,60,95,15,55,80,70,80
-c-068,178,"Mágneses cipőfűző (no-tie)",62,MAYBE,90,65,25,95,15,40,80,70,80
-c-069,179,"LED kijelzős hátizsák programozható",67.7,MAYBE,80,65,55,95,35,55,85,70,80
-c-070,180,"Anti-kék fény szemüveg divatos kerettel",62,MAYBE,90,65,25,95,15,40,80,70,80
-c-072,181,"Digitális LCD rajztábla gyerekeknek 12"",63.7,MAYBE,80,95,0,95,35,40,80,70,80
-c-073,182,"3D nyomtató toll gyerekeknek",55,SKIP,80,20,45,75,35,55,80,70,80
-c-074,183,"Csillagos ég projektor éjszakai fény",47.3,SKIP,80,20,17,75,15,40,80,70,80
-c-075,184,"Interaktív beszélő flash kártya játék",63.2,MAYBE,80,65,40,75,35,55,80,70,80
-c-076,185,"Montessori busy board fa",65.2,MAYBE,80,65,65,75,15,55,85,70,80
-c-081,186,"Szilikon LED éjjeli lámpa állat figurás",63.2,MAYBE,80,65,40,75,35,55,80,70,80
-c-082,187,"Hordozható aromaterápiás diffúzor fa hatású",61.5,MAYBE,80,65,25,95,35,40,80,70,80
-c-083,188,"Asztali LED növénynevelő lámpa",62.2,MAYBE,80,65,30,95,35,40,80,70,80
+c-001,1,"Napelemes kerti fáklya lámpa lobogó effekttel",59.7,SKIP,90,40,45,75,15,55,85,70,80
+c-002,2,"Okos kerti öntöző WiFi időzítővel",53.7,SKIP,65,40,30,95,35,40,85,70,80
+c-003,3,"Kültéri LED szúnyogcsapda UV fénnyel",56,SKIP,80,40,35,95,15,40,80,70,80
+c-005,4,"Napelemes szökőkút úszó kerti tóba",62.2,MAYBE,80,50,40,95,35,55,80,70,80
+c-006,5,"Okos növényszenzor talajnedvesség-mérő",57,SKIP,80,35,35,95,35,40,80,70,80
+c-007,6,"3D Hold lámpa mágneses lebegő",60.7,MAYBE,80,65,18,95,35,40,85,70,80
+c-008,7,"Digitális homokóra LED keretben",58.2,SKIP,80,50,35,75,35,40,85,70,80
+c-009,8,"Fali mágneses növénytartó rendszer",56.7,SKIP,80,40,25,95,35,40,85,70,80
+c-010,9,"Napelemes kristály fénycsapda ablakba",55.2,SKIP,80,40,30,75,35,40,80,70,80
+c-011,10,"Retrofit okos függönymotor",56.7,SKIP,80,40,25,95,35,40,85,70,80
+c-012,11,"LED neon felirat egyedi szöveggel",58.2,SKIP,80,50,35,75,35,40,85,70,80
+c-013,12,"Mini hordozható címkenyomtató Bluetooth",44.5,SKIP,80,20,15,50,15,40,80,70,80
+c-014,13,"Okos gyűrű egészségfigyelő",56.5,SKIP,80,40,50,75,15,40,85,70,80
+c-015,14,"Nyakba akasztható légtisztító mini",53.7,SKIP,80,40,20,75,35,40,80,70,80
+c-016,15,"Bluetooth nyomkövető kártya pénztárcába",55,SKIP,80,20,45,75,35,55,80,70,80
+c-017,16,"Hordozható elektromos kézlegyező",55.7,SKIP,90,40,30,75,15,40,80,70,80
+c-018,17,"UV-C sterilizáló doboz telefonhoz",54,SKIP,80,40,20,75,35,40,85,70,80
+c-019,18,"Okos digitalizáló toll jegyzeteléshez",57,SKIP,80,40,40,75,35,40,85,70,80
+c-020,19,"Ultrahangos szemüvegtisztító mini",55.2,SKIP,80,40,30,75,35,40,80,70,80
+c-021,20,"Mini GPS nyomkövető macskáknak",59,SKIP,80,20,70,75,35,55,85,70,80
+c-022,21,"Automata macskajáték lézerrel",55,SKIP,80,20,45,75,35,55,80,70,80
+c-023,22,"Szilikon kutyamancs-mosó pohár",52,SKIP,80,20,35,75,35,40,80,70,80
+c-024,23,"Interaktív kutya nyalószőnyeg",52.5,SKIP,90,20,35,75,15,40,80,70,80
+c-025,24,"Hordozható kutya vízipalack szűrővel",52,SKIP,80,20,35,75,35,40,80,70,80
+c-026,25,"Okos kisállat etető kamerával",58.2,SKIP,80,20,65,75,35,55,85,70,80
+c-027,26,"Macska ablakülés tapadókorongos",55,SKIP,80,20,45,75,35,55,80,70,80
+c-028,27,"Elektromos gravitációs fűszerőrlő szett",52.2,SKIP,80,20,35,75,35,40,85,70,80
+c-029,28,"Univerzális szilikon fedő készlet 6 db",51.5,SKIP,90,20,15,75,35,40,80,70,80
+c-030,29,"Mini gofri sütő figurás formákkal",54.5,SKIP,80,50,10,75,35,40,85,70,80
+c-031,30,"Hőmérséklet-kijelzős üveg vízforraló",50,SKIP,80,20,20,75,35,40,85,70,80
+c-032,31,"Hordozható USB-C turmix gép",52,SKIP,80,20,35,75,35,40,80,70,80
+c-033,32,"Mágneses fűszertartó szett falra",50,SKIP,80,20,20,75,35,40,85,70,80
+c-034,33,"Elektromos tejhabosító USB töltős",51.2,SKIP,80,20,30,75,35,40,80,70,80
+c-035,34,"Újrahasználható szilikon sütőlap szett",47.5,SKIP,80,20,5,75,35,40,80,70,80
+c-036,35,"Okos fogkefetartó UV sterilizálóval",52.2,SKIP,80,20,35,75,35,40,85,70,80
+c-037,36,"Víznyomás-növelő zuhanyfej szűrővel",54.2,SKIP,80,20,40,75,35,55,80,70,80
+c-038,37,"Automata habszappan adagoló érintésmentes",55.7,SKIP,80,40,20,95,35,40,80,70,80
+c-039,38,"LED nagyítós sminktükör tapadókoronggal",56,SKIP,80,40,35,75,35,40,80,70,80
+c-040,39,"Termosztátos csaptelep adapter gyerekbiztos",56,SKIP,80,40,20,95,35,40,85,70,80
+c-041,40,"Összecsukható szilikon lefolyószűrő",54.2,SKIP,80,40,10,95,35,40,80,70,80
+c-042,41,"Mini masszázspisztoly hordozható",47.7,SKIP,80,20,35,50,15,40,85,70,80
+c-043,42,"Okos ugráló kötél számlálóval",59.2,SKIP,80,40,60,75,15,55,80,70,80
+c-044,43,"Hűtő-melegítő szemmasszírozó",58.5,SKIP,80,35,60,75,15,55,85,70,80
+c-045,44,"EMS nyakmasszírozó intelligens",56.2,SKIP,80,20,65,75,15,55,85,70,80
+c-047,45,"Akupresszúrás lábmasszírozó szőnyeg",52,SKIP,80,20,55,50,15,55,80,70,80
+c-049,46,"Monitor fénysáv asztali lámpa",59,SKIP,80,40,45,75,35,55,80,70,80
+c-050,47,"Ergonomikus vertikális egér vezeték nélküli",55.2,SKIP,80,40,30,75,35,40,80,70,80
+c-051,48,"Szilikon kábeltartó asztali szervező",53.7,SKIP,80,40,20,75,35,40,80,70,80
+c-052,49,"Hordozható E-Ink jegyzetfüzet",54,SKIP,80,40,20,75,35,40,85,70,80
+c-053,50,"3-in-1 vezeték nélküli töltő állvány",52,SKIP,80,20,35,75,35,40,80,70,80
+c-054,51,"USB asztali mini klíma párologtatóval",55.2,SKIP,80,40,30,75,35,40,80,70,80
+c-055,52,"Bluetooth hangszóró ébresztőóra LED-del",55.2,SKIP,80,40,30,75,35,40,80,70,80
+c-057,53,"Mini autós kézi porszívó akkumulátoros",54.5,SKIP,80,40,25,75,35,40,80,70,80
+c-058,54,"Autós hátsó ülés rendszerező tablet tartóval",54.5,SKIP,80,40,25,75,35,40,80,70,80
+c-059,55,"LED autós belső ambient világítás RGB",58.2,SKIP,80,50,40,75,15,55,80,70,80
+c-060,56,"Napelemes gumiabroncs-nyomásmérő TPMS",55.5,SKIP,80,40,30,75,35,40,85,70,80
+c-061,57,"Autós fejpárna memóriahabos nyaktámasz",53,SKIP,80,40,15,75,35,40,80,70,80
+c-062,58,"Lézeres szintező öntapadós falra",54.2,SKIP,65,40,35,95,35,40,80,70,80
+c-063,59,"Akkus mini ragasztópisztoly",54,SKIP,80,20,35,95,35,40,80,70,80
+c-064,60,"24-in-1 precíziós csavarhúzó szett",55.7,SKIP,80,40,20,95,35,40,80,70,80
+c-065,61,"Elektromos akkus olló kartonhoz",57.2,SKIP,80,40,30,95,35,40,80,70,80
+c-066,62,"Mini hőlégfúvó USB töltős",55.7,SKIP,80,40,20,95,35,40,80,70,80
+c-067,63,"UV színváltós napszemüveg",59.7,SKIP,90,20,60,95,15,55,80,70,80
+c-068,64,"Mágneses cipőfűző (no-tie)",57,SKIP,90,40,25,95,15,40,80,70,80
+c-069,65,"LED kijelzős hátizsák programozható",54.2,SKIP,80,20,55,50,35,55,85,70,80
+c-070,66,"Anti-kék fény szemüveg divatos kerettel",57,SKIP,90,40,25,95,15,40,80,70,80
+c-072,67,"Digitális LCD rajztábla gyerekeknek 12"",46.7,SKIP,80,20,0,95,15,40,80,70,80
+c-073,68,"3D nyomtató toll gyerekeknek",55,SKIP,80,20,45,75,35,55,80,70,80
+c-074,69,"Csillagos ég projektor éjszakai fény",47.3,SKIP,80,20,17,75,15,40,80,70,80
+c-075,70,"Interaktív beszélő flash kártya játék",58.2,SKIP,80,40,40,75,35,55,80,70,80
+c-076,71,"Montessori busy board fa",59.2,SKIP,80,35,65,75,15,55,85,70,80
+c-081,72,"Szilikon LED éjjeli lámpa állat figurás",58.2,SKIP,80,40,40,75,35,55,80,70,80
+c-082,73,"Hordozható aromaterápiás diffúzor fa hatású",56.5,SKIP,80,40,25,95,35,40,80,70,80
+c-083,74,"Asztali LED növénynevelő lámpa",57.2,SKIP,80,40,30,95,35,40,80,70,80

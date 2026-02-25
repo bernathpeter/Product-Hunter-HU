@@ -11,8 +11,9 @@ Product_hunter/
 │   │   ├── 00-output-contract.md   # Bemenet/kimenet szerződés
 │   │   ├── 10-stoplist.md          # STOP kategóriák (automatikus kizárás)
 │   │   └── 20-source-policy.md     # Forrás és evidence politika
-│   └── skills/                # 7 pipeline fázis
-│       ├── ideas/SKILL.md         # /ideas – Ötletlista generálás
+│   └── skills/                # Pipeline fázisok
+│       ├── ideas/SKILL.md         # /ideas – Ötletlista generálás (Tier 3)
+│       ├── discover/SKILL.md      # /discover – Chrome-alapú gap felfedezés (Tier 1)
 │       ├── trends/SKILL.md        # /trends – Google Trends ellenőrzés
 │       ├── keywords/SKILL.md      # /keywords – Keyword volumen
 │       ├── market-scan/SKILL.md   # /market-scan – Magyar piaci scan
@@ -81,15 +82,21 @@ Product_hunter/
 
 ## Pipeline (Skills)
 
-7 fázisos, skill-alapú termékkeresési pipeline:
-
+Felfedezés (választható belépési pont):
 ```
-/ideas → /trends → /keywords → /market-scan → /score → /validate → /report
+/ideas    → LLM-alapú ötletgenerálás (Tier 3)
+/discover → Chrome-alapú piaci rés felfedezés (Tier 1)
+```
+
+Értékelés (közös pipeline):
+```
+/trends → /keywords → /market-scan → /score → /validate → /report
 ```
 
 | # | Skill | Leírás | Chrome? |
 |---|-------|--------|---------|
-| 1 | `/ideas` | 50-150 termékjelölt generálás | Nem |
+| 1a | `/ideas` | 50-150 termékjelölt generálás (LLM, Tier 3) | Nem |
+| 1b | `/discover` | Chrome-alapú gap felfedezés (Tier 1) | Igen |
 | 2 | `/trends` | Google Trends adatok | Igen |
 | 3 | `/keywords` | Keyword volumen | Igen |
 | 4 | `/market-scan` | Magyar piaci scan | Igen |
@@ -97,7 +104,7 @@ Product_hunter/
 | 6 | `/validate` | Top termékek validációs terv | Nem |
 | 7 | `/report` | Döntési memo | Nem |
 
-**Bridge script**: `src/pipeline/pipeline-import.js` – összefűzi a 4 adatfájlt, importálja DB-be, ScoringEngine-nel pontoz.
+**Bridge script**: `src/pipeline/pipeline-import.js` – összefűzi a 4 adatfájlt, importálja DB-be, ScoringEngine-nel pontoz. Tier 3 cap: LLM becslésű adatok automatikusan alacsonyabb huGap pontot kapnak.
 
 ### Pipeline adatfájlok
 
@@ -117,7 +124,7 @@ Product_hunter/
 
 **4 tábla:**
 - `runs` – Futtatások (id, created_at, status, source, product_count, notes)
-- `products` – Termékek (összes adat: név, ár, árrés, versenytárs info, stb.)
+- `products` – Termékek (összes adat: név, ár, árrés, versenytárs info, discovery_method, stb.)
 - `scores` – Pontozások (product_id + criterion_key + score + reasoning)
 - `scoring_criteria` – Kritériumok definíciója (config/scoring.json-ból töltődik)
 

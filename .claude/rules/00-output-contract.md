@@ -4,7 +4,8 @@
 
 | # | Skill | Olvas | Ír |
 |---|-------|-------|----|
-| 1 | `/ideas` | – (tudás-alapú) | `data/candidates.jsonl`, `reports/ideas.md` |
+| 1a | `/ideas` | – (tudás-alapú) | `data/candidates.jsonl`, `reports/ideas.md` |
+| 1b | `/discover` | – (Chrome böngészés) | `data/candidates.jsonl` (append), `data/market_scan.csv` (append), `evidence/screenshots/`, `reports/discover.md` |
 | 2 | `/trends` | `data/candidates.jsonl` | `data/trends.csv`, `evidence/trends_exports/*.csv`, `reports/trends.md` |
 | 3 | `/keywords` | `data/trends.csv` | `data/keywords.csv`, `reports/keywords.md` |
 | 4 | `/market-scan` | `data/keywords.csv` | `data/market_scan.csv`, `evidence/screenshots/*.png`, `reports/market_scan.md` |

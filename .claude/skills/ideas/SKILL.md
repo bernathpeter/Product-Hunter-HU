@@ -30,6 +30,7 @@ Nincs külső bemenet – tudás-alapú generálás (LLM saját ismeretei alapj�
   "tags": ["tag1", "tag2"],
   "stopReason": null,
   "confidence": "medium",
+  "discoveryMethod": "llm-ideas",
   "addedAt": "2026-02-24"
 }
 ```
