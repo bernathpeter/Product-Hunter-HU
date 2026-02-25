@@ -18,3 +18,4 @@ data/product-hunter.db-shm
 # OS files
 Thumbs.db
 .DS_Store
+nul
